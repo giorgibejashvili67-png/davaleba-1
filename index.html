@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>დავალება</title>
+</head>
+<body>
+  <script>
+    // 1. მომხმარებლის მონაცემები
+    var name = prompt("შენი სახელი:");
+    var surname = prompt("შენი გვარი:");
+    var birthYear = prompt("შენი დაბადების წელი:");
+    var city = prompt("შენი საცხოვრებელი ადგილი:");
+
+    // 2. ასაკის გამოთვლა
+    var currentYear = new Date().getFullYear();
+    var age = currentYear - birthYear;
+
+    // 3. საბოლოო შეტყობინება
+    alert("გამარჯობა " + name + " " + surname + 
+          ", მიხარია რომ უკვე " + age + 
+          " წლის ხარ და " + city + " აქ ცხოვრობ.");
+  </script>
+</body>
+</html>
+
